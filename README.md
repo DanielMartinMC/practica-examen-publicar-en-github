@@ -8,6 +8,9 @@ Pages](https://docs.github.com/es/pages). Esta práctica-examen la puedes empeza
 
 El día del examen práctico te propondré una serie de mejoras y cambios en ese mismo proyecto, que deberás implementar durante el tiempo establecido .
 
+¡VIVA ESPAÑA!
+
+
 *Fecha* de la práctica-examen:  lunes 24 de Noviembre  
 *Hora* de la práctica-examen: 17:30
 
