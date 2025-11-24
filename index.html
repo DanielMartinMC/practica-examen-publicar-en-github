@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en-US">
   <head>
@@ -5,27 +6,64 @@
     <meta name="viewport" content="width=device-width" />
     <title>Mi experimento CSS + Git</title>
     <style>
-      h1 {
-        color: white;
-        background-color: purple;
-        border: 1px solid black;
-      }
+      	h1 {
+        	color: white;
+        	background-color: purple;
+        	border: 1px solid black;
+      	}
 
-      p {
-        color: aliceblue;
-        background-color: rgb(150, 44, 248);
-        border: 3px black solid;
-        font-size: medium;
-      }
+      	p {
+        	color: aliceblue;
+        	background-color: rgb(150, 44, 248);
+        	border: 3px black solid;
+        	font-size: medium;
+      	}
+	
+	#mascota {
+  		font-size: 40px;     /* ajustable */
+  		font-family: "Courier New", monospace;
+  		user-select: none;
+  		pointer-events: none;
+  		z-index: 9999;
+	}
+
+	.ojo {
+  		display: inline-block;
+  		width: 18px;           
+  		text-align: center;
+  		transition: transform 0.12s ease-out;
+	}	
     </style>
   </head>
   <body>
     <h1>HOLA Git XD !</h1>
     <p>Este es mi primer ej. con CSS y Git</p>
-
+    <div id="mascota">
+      <pre>
+        ( ͠<span class="ojo" id="ojoL">❛</span> ͜ʖ <span class="ojo" id="ojoR">❛</span>)
+      </pre>
+    </div>    
     <h2>Subtítulo</h2>
     <p>Segundo elemento de parrafo</p>
 	<h1>¡HALA MADRID!</h1>
-	<footer>  ESTE ES EL PIE DE PAGINA </footer>	
+	<footer>  ESTE ES EL PIE DE PAGINA </footer>
+   <script>
+	const ojoL = document.getElementById("ojoL");
+	const ojoR = document.getElementById("ojoR");
+
+	document.addEventListener("mousemove", (e) => {
+  	const rect = mascota.getBoundingClientRect();
+  	const cx = rect.left + rect.width / 2; 
+
+  	let dx = (e.clientX - cx) / 80;      
+
+  	const limit = 4;
+  	dx = Math.max(-limit, Math.min(limit, dx));
+
+  	ojoL.style.transform = `translateX(${dx}px)`;
+  	ojoR.style.transform = `translateX(${dx}px)`;
+	});
+</script>	
   </body>
 </html>
+
